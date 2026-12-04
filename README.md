@@ -4,3 +4,4 @@ Documento creado por Mateo Ballester Pérez (manager).
 - Creación repositorio git.
 - Creado documento README.md.
 - Creación repositorio remoto público con GH CLI.
+- Creación de rama develop por Manager.
