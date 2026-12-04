@@ -5,3 +5,4 @@ Documento creado por Mateo Ballester Pérez (manager).
 - Creado documento README.md.
 - Creación repositorio remoto público con GH CLI.
 - Creación de rama develop por Manager.
+- Creación de issues e hitos por Manager.
